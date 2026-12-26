@@ -11,7 +11,8 @@
     "scope": {
       "allowed-owners": [
         "githubnext",
-        "github"
+        "github",
+        "sjoerd2025"
       ],
       "allowed-repositories": [
         "github/gh-aw",
@@ -20,6 +21,7 @@
         "github/gh-aw-actions",
         "github/gh-aw-threat-detection",
         "githubnext/gh-cao",
+        "sjoerd2025/gh-cao",
         "githubnext/gh-aw-wizard",
         "githubnext/gh-aw-workshop"
       ]
